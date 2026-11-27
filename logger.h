@@ -200,8 +200,6 @@ class Logger {
           std::cerr << outputBuffer.str() << std::flush;
         }
 
-        std::raise(SIGTRAP);
-
         LOG_ABORT;
       }
 
